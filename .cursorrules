@@ -1,5 +1,12 @@
 # LangChain Development Rules
 
+## Project Purpose
+- This project is designed for **teaching students** about LangChain
+- Code examples should be **clear, minimal, and educational**
+- Focus on **simplicity and understanding** over complex implementations
+- Examples should demonstrate concepts progressively (basic → advanced)
+- Use clear variable names and comments that help learning
+
 ## Code Style
 - Use type hints for all function parameters and return types
 - Follow PEP 8 style guidelines
@@ -9,6 +16,8 @@
 - Use f-strings for string formatting
 
 ## LangChain Best Practices
+- **Always refer to LangChain 1.0 official documentation and notes** when implementing features
+- Use official LangChain functions when available (e.g., `create_agent` from `langchain.agents`)
 - Always use environment variables for API keys (never hardcode)
 - Load environment variables using python-dotenv's load_dotenv()
 - Use ChatGoogleGenerativeAI from langchain_google_genai for Gemini models
