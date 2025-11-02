@@ -1,0 +1,58 @@
+# LangChain Development Rules
+
+## Code Style
+- Use type hints for all function parameters and return types
+- Follow PEP 8 style guidelines
+- Use descriptive variable and function names
+- Add docstrings to all functions and classes using Google-style format
+- Keep functions focused and single-purpose
+- Use f-strings for string formatting
+
+## LangChain Best Practices
+- Always use environment variables for API keys (never hardcode)
+- Load environment variables using python-dotenv's load_dotenv()
+- Use ChatGoogleGenerativeAI from langchain_google_genai for Gemini models
+- Prefer ChatPromptTemplate over string templates for better structure
+- Use LLMChain for simple sequential chains
+- Handle exceptions gracefully, especially for API calls
+- Set appropriate temperature values based on use case (0.0-1.0)
+- Use model parameter explicitly when initializing Gemini LLMs
+- Check for API key availability before attempting to use the provider
+
+## Project Structure
+- Keep main application logic in app.py or main.py
+- Separate utilities and helpers into separate modules
+- Create a .env file for environment variables (and add .env to .gitignore)
+- Include requirements.txt with all dependencies and versions
+- Add clear README.md with setup instructions
+
+## Error Handling
+- Always check for required environment variables before making API calls
+- Wrap API calls in try-except blocks
+- Provide clear, actionable error messages
+- Log errors appropriately
+
+## Testing
+- Write unit tests for individual components
+- Test with mock responses when possible
+- Verify environment setup before running examples
+
+## Security
+- Never commit API keys or secrets to version control
+- Use .env files for local development
+- Add .env to .gitignore
+- Validate and sanitize user inputs
+
+## Dependencies
+- Pin major versions in requirements.txt (use >= for minor/patch)
+- Use langchain-community for community integrations
+- Use langchain-google-genai for Google Gemini integrations
+- Include python-dotenv for environment variable management
+- Handle optional dependencies gracefully with try-except blocks
+
+## Performance
+- Cache responses when appropriate
+- Use streaming for long-running responses
+- Batch requests when possible
+- Set appropriate timeout values
+
